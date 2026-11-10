@@ -1,0 +1,2 @@
+# Dépendances pour AURA Nutraceutics
+qrcode[pil]
