@@ -5,3 +5,13 @@
 /* Phone layouts, including small screens and the on-screen keyboard. */
 *,*::before,*::after{box-sizing:border-box}main,section,nav,form{min-width:0}img,svg{max-width:100%}.chat-stream{overflow-wrap:anywhere;overscroll-behavior:contain}#liveVoiceBanner{flex-wrap:wrap}#liveVoiceBanner>div{flex-basis:100%}.voice-cancel{padding:8px 14px;font-size:13px;border:1px solid #adbca9;border-radius:10px}input,textarea{max-width:100%}#quizTitle{min-width:0}#quizCard>div:first-child{flex-wrap:wrap;gap:6px}
 @media(max-width:480px){.site-header{gap:10px;padding:14px 16px}.brand{font-size:30px}.brand>span{font-size:30px}.voice-toggle{max-width:190px}.site-header nav{font-size:11px;gap:8px}.welcome h1{font-size:clamp(44px,13vw,62px)}.welcome-actions{align-items:stretch;flex-direction:column}.primary-link{text-align:center}.secondary-link{align-self:center}.chat-welcome h3{font-size:30px}.chat-stream{min-height:280px;max-height:65svh;padding:20px 14px}#view-chat-hero h2{font-size:14px}#voiceWave{max-width:100%;margin-top:8px}#view-chat-hero>div:first-child{flex-wrap:wrap;gap:8px}#view-chat-hero form{display:grid;grid-template-columns:46px minmax(0,1fr);gap:6px}#btnChatSend{grid-column:1/-1;width:100%}#chatInput{width:100%;padding:10px 6px}.priority-chip{font-size:12px;min-height:44px}.composer-note{font-size:11px}#quizCard>div:last-child{flex-wrap:wrap;gap:12px}#quizCard>div:last-child>div{width:100%;justify-content:space-between}#view-quiz-section>div:first-child{flex-wrap:wrap}#quizOptionsContainer .tap-card{padding:14px}.chat-stream .max-w-\[85\%\],.chat-stream .max-w-\[94\%\]{max-width:100%}#productModal{padding:10px;padding-bottom:max(10px,env(safe-area-inset-bottom))}body main{padding-bottom:max(24px,env(safe-area-inset-bottom))}}
+
+.welcome h1, .welcome h2 { letter-spacing: -.045em; text-wrap: balance; }
+.welcome-description { line-height: 1.65; }
+.welcome-actions > *, .priority-chip { min-height: 44px; }
+:where(a, button, input, select, textarea):focus-visible { outline: 2px solid #436b49; outline-offset: 3px; }
+@media (max-width: 480px) {
+  .welcome { grid-template-columns: minmax(0, 1fr); }
+  .welcome-actions { flex-wrap: wrap; }
+  .welcome-actions > * { flex: 1 1 10rem; justify-content: center; }
+}
